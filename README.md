@@ -1,4 +1,4 @@
-# Flutter training 
+# Flutter training
 
 A new Flutter project.
 
